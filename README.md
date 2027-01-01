@@ -114,3 +114,4 @@ pages, list them in `resumePages` in `site.ts`.
   `botcheck` field reduces simple spam but cannot stop a determined sender.
 
 `THIRD_PARTY_NOTICES.md` credits the Java icon, fonts and animation library. `docs/` is not deployed: it holds the original certificate file names and two unlisted duplicates.
+Portfolio source code maintained on GitHub
