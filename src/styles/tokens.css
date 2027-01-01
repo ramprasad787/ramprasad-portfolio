@@ -1,0 +1,35 @@
+/* Every colour on the site comes from this file . */
+:root {
+  --bg: #171816;
+  --bg-alt: #1d1e1a;
+  --surface: #23241f;
+  --raised: #2b2c26;
+  --text: #f3f0e8;
+  --muted: #b8b4aa;
+  --subtle: #89867e; /* small meta on --bg / --bg-alt, and control borders */
+  --line: #393a33;
+  --control: #89867e;
+  --accent: #d97745;
+  --accent-hover: #e58a59;
+  --success: #8da58a;
+  --error: #c87870;
+  --on-accent: var(--bg);
+  --paper: #ffffff; /* certificate and resume pages only */
+
+  --font-display: 'Sora Variable', system-ui, sans-serif;
+  --font-sans: 'Manrope Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-md: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --fs-lg: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-h2: clamp(2.25rem, 1.4rem + 3.4vw, 4.25rem);
+
+  --maxw: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --header-h: 64px;
+  --radius: 2px;
+  --ease: cubic-bezier(0.22, 0.7, 0.2, 1);
+}

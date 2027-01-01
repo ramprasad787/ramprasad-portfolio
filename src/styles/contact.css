@@ -1,0 +1,29 @@
+#contact .section-intro { font-size: var(--fs-md); }
+.contact__grid { display: grid; gap: 3rem; }
+.contact__list li { display: grid; gap: 0.25rem; padding: 1.1rem 0; border-top: 1px solid var(--line); }
+.contact__list .mono { color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.contact__list a, .contact__list span:not(.mono) { font-size: var(--fs-md); text-decoration-color: var(--accent); overflow-wrap: anywhere; }
+.contact__actions { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.form { display: grid; gap: 1.4rem; }
+.form__row { display: grid; gap: 1.4rem; }
+.field { display: grid; gap: 0.4rem; }
+.field label { font-size: 0.8125rem; font-weight: 500; color: var(--muted); }
+.field input, .field textarea { width: 100%; min-height: 52px; padding: 0.7rem 0.9rem; background: var(--surface); border: 1px solid var(--control); border-radius: var(--radius); font-size: 1rem; transition: border-color 0.2s; }
+.field textarea { resize: vertical; min-height: 160px; line-height: 1.55; }
+.field input:hover, .field textarea:hover { border-color: var(--muted); }
+.field input:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.field--error input, .field--error textarea { border-color: var(--error); }
+.field__err { font-size: 0.8125rem; color: var(--error); }
+.form__hp { display: none; }
+.form__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.form__status { flex: 1 1 14rem; font-size: 0.875rem; color: var(--muted); }
+.form__status p { display: flex; gap: 0.5rem; align-items: flex-start; }
+.form__status svg { flex: none; margin-top: 0.1rem; }
+.form__status a { color: var(--text); }
+.form__status--success { color: var(--success); }
+.form__status--error { color: var(--error); }
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (min-width: 640px) { .form__row { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 960px) { .contact__grid { grid-template-columns: 4fr 7fr; gap: 6rem; align-items: start; } }
+@media (min-width: 960px) { #contact .section-title { grid-column: 3 / -1; font-size: clamp(3.5rem, 7vw, 6.5rem); } #contact .section-intro { grid-column: 3 / 9; } }
